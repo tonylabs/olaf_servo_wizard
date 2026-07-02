@@ -1,4 +1,4 @@
-# Dreambo Servo Configuration Wizard
+# Olaf Servo Configuration Wizard
 
 Console UI to detect, inspect and configure Dynamixel and Feetech servos
 over a serial bus, built on top of [`rustypot`](https://crates.io/crates/rustypot)
